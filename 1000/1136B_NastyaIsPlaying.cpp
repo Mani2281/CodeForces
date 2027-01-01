@@ -1,0 +1,7 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int n,k;
+    cin>>n>>k;
+    cout<<(3*n)+min(k-1,n-k);
+}
